@@ -1,4 +1,24 @@
 {
+  "redirects": [
+    {"source": "/profil/impressum", "destination": "/impressum", "permanent": false},
+    {"source": "/profil/datenschutz", "destination": "/datenschutz", "permanent": false},
+    {"source": "/profil/agb", "destination": "/agb", "permanent": false},
+    {"source": "/landing", "destination": "/", "permanent": false},
+    {"source": "/auth/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/demo/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/dashboard/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/early-access/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/unterricht/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/klausurmodus/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/klausuren/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/kalender/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/hausaufgaben/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/abi-rechner/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/insights/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/schreibblock/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/stundenplan/:pfad*", "destination": "/app?webapp=1", "permanent": false},
+    {"source": "/profil/:pfad*", "destination": "/app?webapp=1", "permanent": false}
+  ],
   "rewrites": [
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]

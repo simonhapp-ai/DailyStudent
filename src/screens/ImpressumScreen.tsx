@@ -1,8 +1,8 @@
-import { useNavigate } from 'react-router-dom'
+import { Rechtsseite } from '../components/Rechtsseite'
 
 const SECTIONS = [
   {
-    title: 'Angaben gem. § 5 TMG',
+    title: 'Angaben gem. § 5 DDG',
     rows: [
       { label: 'Betreiber', value: 'Simon Happ Social Media' },
       { label: 'Inhaber', value: 'Simon Happ' },
@@ -44,27 +44,9 @@ const SECTIONS = [
 ]
 
 export function ImpressumScreen() {
-  const navigate = useNavigate()
-
   return (
-    <div className="flex flex-col min-h-dvh bg-background pb-28">
-
-      {/* ── Header ──────────────────────────────────────────── */}
-      <div className="px-4" style={{ paddingTop: 'max(58px, calc(env(safe-area-inset-top, 0px) + 18px))' }}>
-        <button
-          onClick={() => navigate('/profil')}
-          className="flex items-center gap-1 text-text-primary text-[14px] font-medium mb-3 press-sm -ml-0.5"
-        >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
-            <path d="M15 18l-6-6 6-6" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-          Zurück
-        </button>
-        <h1 className="text-[28px] font-bold text-text-primary">Impressum</h1>
-        <p className="text-text-muted text-[13px] mt-0.5">Angaben gem. § 5 TMG</p>
-      </div>
-
-      <div className="px-4 mt-5 space-y-3 lg:px-6 lg:max-w-[760px]">
+    <Rechtsseite titel="Impressum" unterzeile="Angaben gem. § 5 DDG">
+      <div className="mt-5 space-y-3">
         {SECTIONS.map((section) => (
           <div key={section.title} className="bg-surface rounded-card shadow-card-adaptive border border-border/60 overflow-hidden">
             <div className="px-4 py-3 border-b border-border/40">
@@ -83,9 +65,9 @@ export function ImpressumScreen() {
         ))}
 
         <p className="text-text-muted text-[11px] px-1 leading-relaxed pb-4">
-          Stand: Juni 2026
+          Stand: Januar 2027
         </p>
       </div>
-    </div>
+    </Rechtsseite>
   )
 }

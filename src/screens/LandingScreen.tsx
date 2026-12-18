@@ -1,7 +1,6 @@
 import { useRef, useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion, useInView, AnimatePresence } from 'framer-motion'
-import { useUser } from '../context/UserContext'
 
 const E = [0.23, 1, 0.32, 1] as const
 
@@ -340,7 +339,7 @@ function FlashcardMockup() {
 
 // ── Navbar ──────────────────────────────────────────────────────────────────
 
-function Navbar({ onCta, ctaLabel = 'Kostenlos starten' }: { onCta: () => void; ctaLabel?: string }) {
+function Navbar({ onCta }: { onCta: () => void }) {
   return (
     <div className="fixed top-[max(16px,calc(env(safe-area-inset-top,0px)+8px))] sm:top-[max(20px,calc(env(safe-area-inset-top,0px)+8px))] inset-x-0 z-50 flex justify-center px-4 pointer-events-none">
       <motion.div
@@ -371,7 +370,7 @@ function Navbar({ onCta, ctaLabel = 'Kostenlos starten' }: { onCta: () => void; 
           className="flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[12px] font-semibold text-white press-sm shrink-0"
           style={{ background: 'linear-gradient(135deg, #7C3AED, #5B21B6)', boxShadow: '0 2px 8px rgba(124,58,237,0.35)' }}
         >
-          {ctaLabel}
+          App laden
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
@@ -1144,19 +1143,11 @@ function FeatureSection({
 
 export function LandingScreen() {
   const navigate = useNavigate()
-  const { authUser } = useUser()
-  const goToApp = () => {
-    if (authUser) {
-      navigate('/unterricht')
-    } else {
-      navigate('/demo')
-    }
-  }
-  const goToEarlyAccess = () => navigate('/early-access')
+  const goToApp = () => navigate('/app')
 
   return (
     <div className="min-h-dvh" style={{ background: '#FAFAFD', fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif' }}>
-      <Navbar onCta={goToApp} ctaLabel={authUser ? 'App öffnen' : 'Kostenlos starten'} />
+      <Navbar onCta={goToApp} />
 
       {/* ── Hero ──────────────────────────────────────────────────────────── */}
       <section className="relative min-h-dvh flex items-center overflow-hidden pt-24">
@@ -1229,7 +1220,7 @@ export function LandingScreen() {
                 >
                   <span className="absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.18) 50%, transparent 60%)', backgroundSize: '200% 100%', animation: 'shimmer 3s infinite linear' }} />
                   <span className="relative flex items-center justify-center gap-2">
-                    Kostenlos starten
+                    App laden
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M12 5l7 7-7 7" />
                     </svg>
@@ -1242,14 +1233,6 @@ export function LandingScreen() {
                 >
                   Wie es funktioniert
                 </a>
-                <button
-                  onClick={goToEarlyAccess}
-                  className="relative w-full sm:w-auto px-7 py-3.5 rounded-full text-[15px] font-semibold text-white press-sm text-center overflow-hidden"
-                  style={{ background: 'linear-gradient(135deg, #34D399, #059669)', animation: 'ea-glow 2.4s ease-in-out infinite' }}
-                >
-                  <span className="absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.22) 50%, transparent 65%)', backgroundSize: '200% 100%', animation: 'shimmer 2.2s infinite linear' }} />
-                  <span className="relative">Early Access sichern</span>
-                </button>
               </motion.div>
 
               {/* Trust — desktop only */}
@@ -1551,7 +1534,7 @@ export function LandingScreen() {
                   ))}
                 </div>
                 <button onClick={goToApp} className="w-full py-3 rounded-xl text-[14px] font-semibold text-[#160E28] border press-sm" style={{ borderColor: 'rgba(0,0,0,0.12)' }}>
-                  Kostenlos starten
+                  App laden
                 </button>
               </div>
             </FadeUp>
@@ -1610,7 +1593,7 @@ export function LandingScreen() {
                   Jetzt besser werden.
                 </h2>
                 <p className="text-[16px] text-white/60 leading-relaxed mb-9 max-w-lg mx-auto">
-                  Konto erstellen, Fächer eingeben, KI arbeiten lassen.
+                  App laden, Konto erstellen, Fächer wählen. Für iPhone und iPad ab iOS 26.5.
                 </p>
                 <button
                   onClick={goToApp}
@@ -1618,7 +1601,7 @@ export function LandingScreen() {
                   style={{ background: 'linear-gradient(135deg, #7C3AED, #5B21B6)', boxShadow: '0 0 40px rgba(124,58,237,0.4)' }}
                 >
                   <span className="absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.18) 50%, transparent 60%)', backgroundSize: '200% 100%', animation: 'shimmer 3s infinite linear' }} />
-                  <span className="relative">Kostenlos starten</span>
+                  <span className="relative">App laden</span>
                   <svg className="relative" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M5 12h14M12 5l7 7-7 7" />
                   </svg>
@@ -1637,7 +1620,7 @@ export function LandingScreen() {
               <img src="/logo.png" alt="DailyStudent" className="w-full h-full object-cover" style={{ transform: 'scale(1.38)', transformOrigin: 'center' }} />
             </div>
             <span className="text-[13px] font-semibold text-[#160E28]">DailyStudent</span>
-            <span className="text-[12px] text-[#988CAF] ml-1">© 2026 Simon Happ</span>
+            <span className="text-[12px] text-[#988CAF] ml-1">© 2027 Simon Happ</span>
           </div>
           <div className="flex items-center gap-6">
             {[['/impressum', 'Impressum'], ['/datenschutz', 'Datenschutz'], ['/agb', 'AGB']].map(([href, label]) => (
@@ -1651,10 +1634,6 @@ export function LandingScreen() {
         @keyframes shimmer {
           0% { background-position: -200% center; }
           100% { background-position: 200% center; }
-        }
-        @keyframes ea-glow {
-          0%, 100% { box-shadow: 0 2px 10px rgba(52,211,153,0.35), 0 0 0 0 rgba(52,211,153,0); }
-          50% { box-shadow: 0 4px 20px rgba(52,211,153,0.6), 0 0 18px 2px rgba(52,211,153,0.2); }
         }
       `}</style>
     </div>

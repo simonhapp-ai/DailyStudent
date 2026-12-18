@@ -1,15 +1,9 @@
-import { useNavigate } from 'react-router-dom'
-import { Header } from '../components/ui/Header'
-import { zurueckZiel } from '../lib/appMode'
+import { Rechtsseite } from '../components/Rechtsseite'
 
 export function AGBScreen() {
-  const navigate = useNavigate()
-
   return (
-    <div className="flex flex-col min-h-dvh bg-background pb-28">
-      <Header title="Nutzungsbedingungen" subtitle="Terms and Conditions" onBack={() => navigate(zurueckZiel())} />
-
-      <div className="px-4 mt-4 space-y-6 text-[13px] text-text-secondary leading-relaxed lg:px-6 lg:max-w-[760px]">
+    <Rechtsseite titel="Nutzungsbedingungen" unterzeile="Terms and Conditions">
+      <div className="mt-5 space-y-6 text-[13px] text-text-secondary leading-relaxed">
 
         {/* Meta */}
         <div className="bg-surface border border-border/60 rounded-card p-4 shadow-card-adaptive">
@@ -259,7 +253,7 @@ export function AGBScreen() {
         </Section>
 
       </div>
-    </div>
+    </Rechtsseite>
   )
 }
 
