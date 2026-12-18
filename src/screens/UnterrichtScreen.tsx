@@ -10,6 +10,7 @@ import { SubjectIcon, QuickNotesIcon } from '../components/ui/SubjectIcon'
 import { Icon } from '../components/ui/Icon'
 import { Stage } from '../components/ui/Stage'
 import { Banner } from '../components/ui/Banner'
+import { WebEndeZeile } from '../components/ui/WebEndeHinweis'
 import { ListGroup, ListRow } from '../components/ui/ListGroup'
 import { EmptyState } from '../components/ui/EmptyState'
 import { hasLocalOnlyAttachments, transferNoteAttachmentsToCloud } from '../lib/noteStorage'
@@ -429,6 +430,8 @@ export function UnterrichtScreen() {
         </div>
       ) : (
         <div className="px-4 mt-5 space-y-3">
+
+          <WebEndeZeile />
 
           {/* ── Sicherungs-Banner: Fotos, die nur lokal liegen ─────
               Bleibt so lange stehen, wie es betroffene Notizen gibt — kein

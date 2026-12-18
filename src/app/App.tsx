@@ -27,7 +27,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { error: string |
 import { BottomNav } from '../components/ui/BottomNav'
 import { DesktopSidebar, DesktopSidebarWide } from '../components/ui/DesktopSidebar'
 import { SyncErrorBanner } from '../components/ui/SyncErrorBanner'
-import { UmstiegHinweis } from '../components/ui/UmstiegHinweis'
+import { WebEndeHinweis } from '../components/ui/WebEndeHinweis'
 import { XpToast } from '../components/ui/XpToast'
 import { AttachmentToast } from '../components/ui/AttachmentToast'
 import { StreakBadge } from '../components/ui/StreakBadge'
@@ -471,10 +471,10 @@ export function App() {
         <BrowserRouter>
           <Layout consentGiven={consentGiven} onConsentGiven={handleConsent} />
           {/* Über `Layout`, nicht darin: Layout kehrt für Landing, Anmeldung,
-              Onboarding und Zwei-Faktor früh zurück — und genau dort landet
-              jemand, dessen Speicher gerade abgeräumt wurde. Der Hinweis
-              gehört an die Stelle, die immer gerendert wird. */}
-          <UmstiegHinweis />
+              Onboarding und Zwei-Faktor früh zurück. Dass die Web-App schließt,
+              muss aber auch dort stehen — sonst legt jemand noch ein Konto an,
+              ohne es zu wissen. */}
+          <WebEndeHinweis />
           {!consentGiven && <CookieBannerGate onConsent={handleConsent} />}
         </BrowserRouter>
         {analyticsOn && <Analytics />}
