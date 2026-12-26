@@ -8,7 +8,7 @@ export function AGBScreen() {
         {/* Meta */}
         <div className="bg-surface border border-border/60 rounded-card p-4 shadow-card-adaptive">
           <p className="text-[11px] text-text-muted uppercase font-semibold tracking-wide mb-1">Letzte Aktualisierung</p>
-          <p className="text-text-primary font-semibold">28. August 2026</p>
+          <p className="text-text-primary font-semibold">26. Dezember 2026</p>
         </div>
 
         {/* Agreement */}
@@ -64,8 +64,8 @@ export function AGBScreen() {
           <SubHeading>Subscription Plans</SubHeading>
           <p>We offer a paid subscription tier, "DailyStudent Pro", in the following durations and prices (in EUR, incl. applicable VAT):</p>
           <ul className="list-disc pl-5 mt-2 space-y-1">
-            <li><strong>DailyStudent Pro — Monthly:</strong> €7.99, billed every month.</li>
-            <li><strong>DailyStudent Pro — Yearly:</strong> €59.99, billed every 12 months.</li>
+            <li><strong>DailyStudent Pro — Monthly:</strong> €9.99, billed every month.</li>
+            <li><strong>DailyStudent Pro — Yearly:</strong> €99.99, billed every 12 months.</li>
           </ul>
           <p className="mt-2">Current prices are also always shown in the app before purchase. We may introduce additional plans or change these prices from time to time; any price change will be communicated to you in advance and, where required by App Store or applicable law, will require your affirmative consent before it takes effect on your next renewal.</p>
 
@@ -82,7 +82,7 @@ export function AGBScreen() {
           <p>If you purchase DailyStudent Pro via dailystudent.de, your subscription is billed through Stripe and will continue and automatically renew for the same duration at the then-current price unless cancelled before the renewal date. You consent to our charging your payment method on a recurring basis without requiring your prior approval for each recurring charge, until such time as you cancel.</p>
 
           <SubHeading>Free Trial — DailyStudent Pro Monthly (App Store)</SubHeading>
-          <p>New subscribers may be eligible for a 1-week (7-day) free trial when purchasing <strong>DailyStudent Pro — Monthly</strong> through the iOS app. No payment is charged during the trial period. Unless you cancel at least 24 hours before the trial ends, your subscription automatically converts into a paid DailyStudent Pro — Monthly subscription at €7.99, and your Apple ID payment method will be charged for the first billing period at that time. You can cancel at any point during the trial at no cost via Settings → [your name] → „Abonnements" on your device, or in-app via Profil → Account → „Abo verwalten" — see Cancellation below for full instructions. Each Apple ID is eligible for one free trial per subscription group, subject to Apple's standard introductory-offer eligibility rules. No free trial is offered on the Yearly plan.</p>
+          <p>New subscribers may be eligible for a 1-week (7-day) free trial when purchasing <strong>DailyStudent Pro — Monthly</strong> through the iOS app. No payment is charged during the trial period. Unless you cancel at least 24 hours before the trial ends, your subscription automatically converts into a paid DailyStudent Pro — Monthly subscription at €9.99, and your Apple ID payment method will be charged for the first billing period at that time. You can cancel at any point during the trial at no cost via Settings → [your name] → „Abonnements" on your device, or in-app via Profil → Account → „Abo verwalten" — see Cancellation below for full instructions. Each Apple ID is eligible for one free trial per subscription group, subject to Apple's standard introductory-offer eligibility rules. No free trial is offered on the Yearly plan.</p>
 
           <SubHeading>Other Promotional Access</SubHeading>
           <p>From time to time we may also grant temporary access to Pro features free of charge through separate promotional programs — for example, our referral program, which grants a limited period of Pro access to users who successfully refer a specified number of new users. Such promotional access is distinct from the free trial described above: it does not require a payment method and automatically ends at the end of the stated period unless you separately purchase a paid subscription. Details and duration of any active promotion are shown in the app. We have the right to limit or discontinue promotional access at our discretion.</p>

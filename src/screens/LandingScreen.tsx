@@ -1548,7 +1548,7 @@ export function LandingScreen() {
                     <span className="text-[10px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full" style={{ background: 'rgba(124,58,237,0.4)', color: '#A78BFA' }}>Beliebt</span>
                   </div>
                   <div className="flex items-end gap-1.5 mb-5">
-                    <p className="font-black text-[36px] text-white leading-none" style={{ letterSpacing: '-0.03em' }}>€7,99</p>
+                    <p className="font-black text-[36px] text-white leading-none" style={{ letterSpacing: '-0.03em' }}>€9,99</p>
                     <p className="text-[14px] text-white/50 mb-1.5">/Mo</p>
                   </div>
                   <div className="space-y-3 mb-7">
@@ -1570,9 +1570,9 @@ export function LandingScreen() {
                   </div>
                   <button onClick={goToApp} className="w-full py-3 rounded-xl text-[14px] font-bold text-white press-sm relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #7C3AED, #5B21B6)' }}>
                     <span className="absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.15) 50%, transparent 60%)', backgroundSize: '200% 100%', animation: 'shimmer 3s infinite linear' }} />
-                    <span className="relative">Pro freischalten · €59,99/Jahr</span>
+                    <span className="relative">Pro freischalten · €99,99/Jahr</span>
                   </button>
-                  <p className="text-center text-[11px] text-white/40 mt-3">Oder €7,99/Monat · Jederzeit kündbar</p>
+                  <p className="text-center text-[11px] text-white/40 mt-3">Oder €9,99/Monat · Jederzeit kündbar</p>
                 </div>
               </div>
             </FadeUp>
