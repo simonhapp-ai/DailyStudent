@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Capacitor } from '@capacitor/core'
 import { QrCode } from '../components/QrCode'
-import { APP_STORE_URL, KONTAKT_MAIL, MINDEST_IOS, WEB_ENDE_DATUM } from '../lib/appStore'
+import { APP_STORE_URL, FOTOS_LOESCHUNG_DATUM, KONTAKT_MAIL, MINDEST_IOS, WEB_ENDE_DATUM } from '../lib/appStore'
 
 // Ziel jedes „App laden"-Knopfs und aller alten Adressen. Wer von einer alten
 // Adresse kommt, bringt `?webapp=1` mit und liest zuerst, was passiert ist.
@@ -162,6 +162,10 @@ export function AppHolenScreen() {
                 wurden, lädt die App nach.
               </p>
               <p>Neue Fotos bleiben auf dem Gerät, mit dem du sie aufnimmst.</p>
+              <p>
+                Ältere Fotos löschen wir am {FOTOS_LOESCHUNG_DATUM} von unserem Server. Öffne die App vorher einmal im WLAN, damit sie auf
+                deinem Gerät liegen. Der Text deiner Notizen bleibt gesichert.
+              </p>
             </Frage>
             <Frage titel="Ich habe Android oder ein älteres iPhone.">
               <p>

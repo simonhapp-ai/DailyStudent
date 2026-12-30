@@ -10,3 +10,9 @@ export const WEB_ENDE_DATUM = '3.\u00A0Januar\u00A02027'
 /** Kontakt für Auskunft und Löschung — dieselbe Adresse wie im Impressum.
  *  (datenschutz@dailystudent.de kann keine Mails empfangen: kein MX-Eintrag.) */
 export const KONTAKT_MAIL = 'simon.happ@gmx.de'
+
+/**
+ * Ab wann ältere Fotos vom Server gelöscht werden. Muss mindestens 30 Tage nach
+ * der Ankündigungsmail und nach dem Erscheinen von Version 2.6 liegen.
+ */
+export const FOTOS_LOESCHUNG_DATUM = '15.\u00A0Februar\u00A02027'
